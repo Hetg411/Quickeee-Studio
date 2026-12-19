@@ -1,0 +1,7 @@
+[
+  { "code": "WELCOME10", "title": "Welcome savings", "description": "Get 10% off your first style update.", "type": "percentage", "value": 10, "minimumOrder": 999, "maxDiscount": 500, "expiryDate": "2027-12-31" },
+  { "code": "STYLE200", "title": "Flat ₹200 off", "description": "Save ₹200 on orders above ₹1,499.", "type": "flat", "value": 200, "minimumOrder": 1499, "maxDiscount": null, "expiryDate": "2027-09-30" },
+  { "code": "DENIM15", "title": "Denim days", "description": "Enjoy 15% off on your wardrobe refresh.", "type": "percentage", "value": 15, "minimumOrder": 1999, "maxDiscount": 750, "expiryDate": "2027-08-31" },
+  { "code": "SAVE300", "title": "Spend & save", "description": "Get ₹300 off orders above ₹2,999.", "type": "flat", "value": 300, "minimumOrder": 2999, "maxDiscount": null, "expiryDate": "2027-11-30" },
+  { "code": "FESTIVE20", "title": "Festive edit", "description": "Take 20% off, up to ₹1,000.", "type": "percentage", "value": 20, "minimumOrder": 3499, "maxDiscount": 1000, "expiryDate": "2027-12-15" }
+]
